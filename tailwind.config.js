@@ -1,0 +1,21 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'gov-blue': '#003DA5',
+        'gov-blue-dark': '#002B73',
+        'tech-cyan': '#00BCD4',
+        'tech-teal': '#009688',
+      },
+      fontFamily: {
+        sans: ['Inter', 'Roboto', 'system-ui', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
